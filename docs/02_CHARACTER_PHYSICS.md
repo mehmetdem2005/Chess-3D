@@ -1,0 +1,5 @@
+# Penguen hareketi ve fizik
+Owner: physics. Bağımlılık: 13. Godot CharacterBody3D ile kontrollü locomotion; RigidBody3D nesneler; düşme anında kontrollü kısmi/tam ragdoll, sonra güvenli toparlanma. Normal hareket ragdoll değildir. Ağırlık merkezi ve eğim → denge; hız/ivme, kütle ve momentum → durma mesafesi; yüzey profili → sürtünme (kar/buz/kaya); gaga tutma bağlantısı; kanat itişi/dengesi; darbe → stumble/fall; rüzgâr kuvveti; su direnci ve yüzdürme ayrı durum.
+Durumlar: Grounded, Slide, Stumble, Ragdoll, Recover, Carry, Swim; eşzamanlı durumlar açıkça tanımlanmalı. Girdi ve fizik tick ayrılır. Yokuşta hızlanma, penguenler arası çarpışma, karın üstünde kayma. Kuvvetler sınırlı, hız/penetrasyon/NaN koruması, yeniden giriş ve sıfırlama.
+Tutma: fizik bağlantısı veya yay sönümleyici, hedef gaga noktası, kuvvet sınırı, bırakma hızının aktarımı. Ağ otoritesi 13'e göre. Tuning kaynakları koddan ayrılır.
+Kabul: joystick gecikmesiz hissedilir; 20 tekrar kayma/çarpışma sonrası sıkışma olmaz; kar/buz durma mesafesi karşılaştırılır; oyuncu kontrolü geri alır; iki cihaz aynı ortak nesne durumunu görür. Ölçüm yoksa tuning eşikleri öneridir.

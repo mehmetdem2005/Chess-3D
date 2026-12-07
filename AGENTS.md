@@ -1,0 +1,9 @@
+# Ajan çalışma sözleşmesi
+Bu dal bağımsız penguen oyunu içindir. FareOyunu, ana dal ve ilgisiz projelere dokunma. Önce README, docs/INDEX.md, engineering/HANDOFF.md ve engineering/TASKS.md; sonra seçilen görevin sistem belgesi ve bağımlılıkları.
+1. Tek görev seç, durumunu IN_PROGRESS olarak kaydet; hedef, kapsam dışı, dosya sahipliği, bağımlılık, test planı ve rollback belirle. Paralel görev ancak dosya/sözleşme çakışması yoksa; entegrasyon ajanı onaylar.
+2. Önce tekrar üretilebilir baseline, sonra küçük değişiklik. Varsayımları ADR olarak kaydet; kullanıcı onayı gerektiren ürün kapsamı değişikliklerini öneri olarak bırak. Gereksiz bağımlılık, geniş refactor, görsel kalite düşürerek sahte performans artışı yasak.
+3. Görev dalları: task/penguin-<ID>-<slug>; ana geliştirme dalı game/penguin-coop. Force push, main merge ve otomatik release yok. Mevcut branch durumunu kontrol et; başkasının işini ezme.
+4. Her görevde headless import/parse, ilgili birim/entegrasyon, gerekiyorsa iki istemci ağ simülasyonu ve gerçek cihaz profili. CI PASS yalnızca çalıştırılan testleri kanıtlar; FPS kanıtı değildir. Cihaz yoksa NOT_MEASURED.
+5. Test çıktısı, commit SHA, komut, motor sürümü, renderer, cihaz, eski/yeni ölçüm ve bilinen hataları kaydet. Başarısız deney silinmez. Test yokken DONE denmez. Kod ile belgeler aynı değişiklikte güncellenir.
+6. Her görev sonunda engineering/HANDOFF.md ve TASKS.md güncelle; bir sonraki tek somut adımı yaz. Belge sahipliği: oyun tasarımı=design; fizik=physics; ağ=network; ses=voice; render=performance; QA=quality. Bir kişi birden çok rol üstlenebilir; paralel çalışıldığına dair sahte iddia yok.
+7. Kullanıcıya rapor: ne değişti, neden, test/CI linki, ölçülen eski-yeni, risk, sonraki adım; performans yoksa bunu açık söyle. Kullanıcı mobil testini bekleyen işleri DEVICE_PENDING işaretle.

@@ -1,0 +1,5 @@
+# Dünya ve çevresel olaylar
+Owner: world. Bağımlılık: 02, 13, 14.
+Bölgeler: koloni, taşlık kıyı, ince buz, buz adası, av alanı, fok alanı, derin okyanus. İlk dünya küçük kapalı greybox; tam açık dünya son aşama. Buz çatlaması rotayı ayırır; gelgit kıyıyı basar; yüzen buz sürükler; kar fırtınası görüşü düşürür; eğim kaydırır; akıntı rotayı değiştirir; dalga kıyıdan suya iter; kar birikimi yolları kısmen kapatır.
+Fırtınada yön/kuvvet, wind chill, siper, vücut ve yumurta ısı kaybı; oyuncular yan yana durabilir, koloniye sığınabilir, sesle birbirini bulabilir. Olay yöneticisi seed + zaman + koşul ile deterministik karar üretir; ortak tehlike durumu sunucuda. Yüzen buz için sınırlı sayıda fizik gövdesi, ince buz için bölgesel durum/mesh geçişi. Tam akışkan simülasyonu ve her kar tanesine fizik yok.
+Kabul: buz köprüsü kırıldığında alternatif rota/kurtarma mümkün; aynı olay iki istemcide tutarlı; fırtına telegraph ile anlaşılır; siper ısı kaybını ölçülebilir azaltır; olay sonrası dünya kaydı doğru.

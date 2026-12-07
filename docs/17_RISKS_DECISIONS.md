@@ -1,0 +1,4 @@
+# Riskler ve ürün kararları
+Kabul edilmiş kullanıcı yönü: iki arkadaş, erkek/dişi penguen, mikrofon, fizik, stilize gerçekçi mobil oyun, aile ve yumurta, taş yuva, devriye, av, fırtına, yırtıcılar. İmparator penguenleri ayak üstü kuluçka yapar ancak taş yuva yapmaz; oyunda kurgusal tür/hibrid davranış tasarım özgürlüğü önerilir. Gerçek biyoloji iddiası değil. Yavrunun eğitimi, gaga ile kurtarma ve fizik komedisi oyunlaştırmadır.
+Açık kararlar: gerçek tür mü kurgu mu; motor kesin sürümü; host/relay ve codec; oturum uzunluğu; save/checkpoint ve ölüm kuralları; tek oyuncu modu; online servis maliyeti; mobil cihaz kalite kademeleri; isim; mikrofon/yırtıcı genlik etkileşimi. Öncelik riski: iki istemci fizik divergence, input latency, termal, ses NAT/izin, açık dünya büyüklüğü, oyuncu beklemesi. Çözüm: önce vertical slice, küçük görevler, ağ ve cihaz testleri.
+Bu dosyada belirtilen teknik sayılar/öneriler kullanıcı tarafından ayrıca onaylanmış veya ölçülmüş değildir.

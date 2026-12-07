@@ -1,0 +1,5 @@
+# Mobil UX ve kontroller
+Owner: UX. Bağımlılık: 02, 03, 06, 08, 09.
+Yatay ekran, third-person tüm penguen görünür. Sol başparmak joystick; sağ ekran sürükleme kamera; sağ altta duruma göre 3–4 eylem. Kara: Tut, Koş, Kay, Çağır. Yumurta: Hizala, Devret, Koru, Çağır. Su: Yüksel, Dal, Hızlan, Avlan; sıyrılma bağlama göre. Kurtarma: Yakala, Çek, Destekle, Yardım. Basılı tutma/bırakma anlamlı, mikrofon simgesi ve mute; eylem ulaşılabilir değilse neden göster. Sıcaklık, enerji, yumurta durumu, oksijen (suda), eş/yavru durumu gerekli anda. Mini harita varsayılan zorunlu değil; pusula/işaret opsiyonel.
+Safe area, farklı ekran oranı, solak düzen, tuş ölçeği, hassasiyet, renk dışı risk göstergesi, titreşim kapatma. Animasyon hissi için input smoothing gecikme yaratmamalı. Parmağı çekince eylem hemen iptal (gerekiyorsa fiziksel momentum devam eder).
+Kabul: iki başparmakla kamera+hareket+eylem; mod geçişi tuşu yanlış çalıştırmaz; multitouch/cancel/pause; gerçek Android ekran testi; ses izni reddinde UI kullanılabilir.

@@ -1,0 +1,5 @@
+# Yumurta: imza mekanik
+Owner: physics/design. Bağımlılık: 02, 13, 11.
+Yumurta tek kimlikli ağ otoriteli fizik nesnesidir; kütle, momentum, kabuk dayanıklılığı, sıcaklık, embriyo gelişimi, maruz kalma süresi, darbe hassasiyeti. Kuluçka kesesi altında güvenli taşıma; aktarımda ayak/pozisyon/hız hizası. Oyuncu A keseyi açar ve kontrollü biçimde iter, B ayaklarını hizalar, kesiğini açıp alır. Otomatik tek tuş transferi yok. Transfer göstergesi, sıcaklık ve risk geri bildirimi.
+State: Held(A/B) → Align → Exposed/Transferring → Held(other) veya Free/Rolling → Recovered / Cracked / Failed. Tek otorite transaction, iki eşzamanlı grab'de tek kazanan, aynı yumurtanın kopyası yok. Uzaklık, yön, göreli hız ve zamanlama sunucuda doğrulanır. Yüksek darbe hasarı arttırır; küçük darbeler kurtarılabilir. Soğuk kaybı maruziyet ve rüzgâr ile artar; ısı eşikleri biyoloji iddiası değil oyun tuning'i.
+Kabul: iki farklı oyuncu transferi başlatabilir, yanlış hizalama kontrollü başarısız olur, yumurta yokuşta yuvarlanır, kurtarılabilir; aynı anda tutma/bağlantı kopması/yeniden girişte tek sahiplik; 100 transfer testinde duplicate yok.

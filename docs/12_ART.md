@@ -1,0 +1,5 @@
+# Görsel yön
+Owner: art/performance. Bağımlılık: 14.
+PEAK benzeri okunabilir stilize 3D gerçekçilik: doğal penguen anatomisi, yumuşak şekiller, komik yürüyüş ve fiziksel animasyon, güçlü silüet, hafif tüy dokusu (tek tek geometrik tüy yok), sade buz/kar/kaya. Ne çizgi film sinematiği ne fotogerçekçi belgesel. Oynanış kamerası tam karakter gösterir; düşük maliyetli kar parçacığı, basit materyaller, renk paleti soğuk mavi/beyaz, tehlike kontrastı; su altında okunabilir derinlik.
+PBR gerekli olduğunda; düşük shader karmaşıklığı, atlas/LOD, mipmap, basit collision mesh. Gölge, yansıma, volumetrik efekt, çok katmanlı materyal ve postprocess cihaz A/B testi ile seçilir; film kalitesi hedef değil. Önce greybox, sonra stil referansı, gerçek oyun ekranı. Varlık kaynak/lisans/attribution manifesti; başka oyundan asset kopyalanmaz.
+Kabul: aynı kamera ile kara, yumurta, yırtıcı, fırtına, su, yavru sahneleri okunabilir; Android cihaz bütçesi sağlanır. Konsept görselleri gerçek Godot çıktısı olarak etiketlenmez.

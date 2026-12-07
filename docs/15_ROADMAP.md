@@ -1,0 +1,4 @@
+# Aşamalı geliştirme
+Owner: integration. P00 motor/boş proje/CI/benchmark; P01 penguen kontrolü (yürü, koş, kay, düş, denge, çarpışma); P02 iki oyunculu oda ve mikrofon/ağ spike; P03 yumurta fizik/transfer/ısı; P04 taş/yuva; P05 kırılan buz/rüzgâr/kayganlık/fırtına; P06 yüzme/oksijen/akıntı/av; P07 balık/yırtıcı/NPC; P08 aile/yavru; P09 tam dünya, optimizasyon, yayın hazırlığı.
+İlk vertical slice P00–P03: küçük gri arena, iki penguen, mikrofon/alternatif işaret, tek yumurta, eğim ve kurtarma. Açık dünya, fotogerçekçilik, büyük asset paketi, ekonomi ve kapsamlı AI yok. P02 ağ kararları P03'ten önce test edilir. P04–P09 önce prototip kabulü; her aşama cihaz ve QA gate, önceki özellik korunur. Performans her aşamada, P09'a ertelenmez. İlk release boyutu ve süre henüz kararlaştırılmadı.
+Kabul: her fazın TASKS kaydı ve bağımlılıkları, test çıktısı, commit, regresyon raporu ve handoff; kullanıcı ürün değişikliklerini onaylar.
