@@ -17,4 +17,5 @@
 - 15_ROADMAP: aşamalar
 - 16_QA: test ve kabul
 - 17_RISKS_DECISIONS: kararlar ve açık sorular
+- 18_UNDERWATER_MANEUVER_RIG_RESEARCH: su altı manevraları, bilimsel araştırma, rig ve video referansları
 Engineering: TASKS, HANDOFF, DECISIONS, EXPERIMENTS, TASK_TEMPLATE. Her teknik belge plan statüsündedir, uygulanmış özellik iddiası değildir.
