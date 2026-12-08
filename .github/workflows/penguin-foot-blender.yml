@@ -9,27 +9,28 @@ permissions:
 jobs:
   model:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Install Blender from Ubuntu or official Python module
+      - name: Install official Blender Python module
+        env:
+          PIP_DISABLE_PIP_VERSION_CHECK: '1'
+          PIP_DEFAULT_TIMEOUT: '120'
         run: |
-          if sudo apt-get update && sudo apt-get install -y blender; then
-            blender --version
-          else
-            python -m pip install bpy==4.5.3
-            python -c 'import bpy; print(bpy.app.version_string)'
-          fi
+          python -m pip install --only-binary=:all: --retries 3 bpy==4.5.3
+          python -c 'import bpy; print("Blender engine:", bpy.app.version_string); assert bpy.app.version[:2] == (4,5)'
       - name: Model and render in Blender Cycles
         run: |
-          if command -v blender >/dev/null; then
-            blender -b --factory-startup --python-exit-code 1 --python tools/penguin_foot_blender.py
-          else
-            python tools/penguin_foot_blender.py
-          fi
+          python -u tools/penguin_foot_blender.py
+          test -s output/penguin_foot.blend
+          test -s output/penguin_foot.glb
+          test -s output/perspective.png
+          test -s output/top.png
+          test -s output/front.png
+          test -s output/mesh_report.json
       - name: Publish Blender files and actual renders
         uses: actions/upload-artifact@v4
         with:
