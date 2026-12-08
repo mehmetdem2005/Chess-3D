@@ -1,0 +1,28 @@
+name: Penguin foot native Blender
+on:
+  push:
+    branches: ['game/penguin-foot-blender']
+    paths: ['tools/penguin_foot_blender.py', '.github/workflows/penguin-foot-blender.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  model:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install official Blender
+        run: |
+          curl --fail --location --retry 3 https://download.blender.org/release/Blender4.5/blender-4.5.3-linux-x64.tar.xz -o /tmp/blender.tar.xz
+          mkdir -p /tmp/blender
+          tar -xJf /tmp/blender.tar.xz -C /tmp/blender --strip-components=1
+          /tmp/blender/blender --version
+      - name: Model and render in Blender Cycles
+        run: /tmp/blender/blender -b --factory-startup --python-exit-code 1 --python tools/penguin_foot_blender.py
+      - name: Publish Blender files and actual renders
+        uses: actions/upload-artifact@v4
+        with:
+          name: penguin-foot-native-blender
+          path: output/
+          if-no-files-found: error
